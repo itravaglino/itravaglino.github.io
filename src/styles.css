@@ -1072,15 +1072,6 @@ a:hover {
   color: var(--paper-mute);
 }
 
-.cv-repos {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.3rem 1rem;
-  padding: 0;
-  margin: 0.4rem 0 0;
-  list-style: none;
-}
-
 .cv-skills {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1565,18 +1556,92 @@ html.motion .page-home .hero .mask-line {
     background: #fff;
   }
 
-  .cv-block,
-  .cv-honor,
-  .job {
+  .cv-head {
+    padding-bottom: 0.55rem;
+  }
+
+  .cv-head h1 {
+    font-size: 2.6rem;
+  }
+
+  .cv-head .role {
+    margin-top: 0.4rem;
+  }
+
+  .cv-head .role::before {
+    margin-bottom: 0.4rem;
+  }
+
+  .cv-meta {
+    margin-top: 0.45rem;
+  }
+
+  .cv-sheet a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .cv-block {
+    padding: 0.55rem 0 0;
     break-inside: avoid;
+  }
+
+  .job {
+    break-inside: auto;
+  }
+
+  .cv-block h2 {
+    margin-bottom: 0.35rem;
+  }
+
+  .cv-block p,
+  .cv-block li {
+    font-size: 0.9rem;
+    line-height: 1.32;
+  }
+
+  .cv-block h3,
+  .cv-skills h3 {
+    font-size: 0.98rem;
+  }
+
+  .cv-block h2,
+  .cv-block h3,
+  .cv-job-head,
+  .cv-edu-head {
+    break-after: avoid;
+  }
+
+  .cv-honor,
+  .cv-skills,
+  .cv-skills > div {
+    break-inside: avoid;
+  }
+
+  .cv-honor {
+    padding-top: 0.4rem;
+  }
+
+  .cv-honor + .cv-honor {
+    margin-top: 0.25rem;
+    padding-top: 0.45rem;
   }
 
   .cv-block--flow {
     break-inside: auto;
   }
 
+  .cv-block--flow h2 {
+    break-after: avoid;
+  }
+
+  .cv-skills {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.45rem 1.1rem;
+  }
+
   @page {
     size: A4;
-    margin: 12mm;
+    margin: 10mm;
   }
 }
